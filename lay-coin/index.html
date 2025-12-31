@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Lay-coin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    font-family: Tahoma, Arial;
+    background: #141414;
+    color:#fff;
+    margin:0;
+    padding:0;
+    direction: rtl;
+}
+
+header{
+    text-align:center;
+    padding:30px 15px;
+}
+
+header h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+header p{
+    opacity:0.9;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background: rgba(255,255,255,0.08);
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.card h2{
+    margin-top:0;
+    color:#fffb26;
+}
+
+.agent{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:15px;
+    padding:15px;
+    background: rgba(0,0,0,0.3);
+    border-radius:12px;
+}
+
+.agent div{
+    line-height:1.7;
+}
+
+button{
+    background:#fffb26;
+    border:none;
+    padding:10px 18px;
+    border-radius:20px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#fffb26;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    opacity:0.7;
+    font-size:14px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background: rgb(255, 227, 67);
+  box-shadow: 0 2px 10px rgba(63, 63, 63, 0.05);
+}
+
+.logo {
+  font-size: 15px;
+  font-weight: bolder;
+  color: #313131;
+}
+
+.menu a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #555;
+}
+</style>
+</head>
+
+<body>
+
+
+<nav class="navbar">
+  <div class="logo">BINANCE pay</div>
+  <div class="menu">
+    <a href="privacy.html">الخصوصية</a>
+  </div>
+</nav>
+
+
+<header>
+    <h1>Lay-coin</h1>
+    <p>فرصه جديدة في عالم بلوكتشين - عملة رقمية نفس فكرة بيتكوين</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>عن العملة</h2>
+        <p>
+            Lay-Coin هي عملة رقمية مُشفّرة مطوّرة وفق مفهوم حديث يركّز على السرعة، البساطة، وإمكانية الوصول.
+        </p>
+
+        <p>
+            تم تصميمها لتوفير فرص ربح سريعة عبر نظام تداول مباشر ومرن.
+            تعتمد Lay-Coin على شبكة تشغيل رقمية جديدة تعمل بدون وسيط 
+        </p>
+
+        <p>
+            مركزي، مما يضمن:
+سرعة عالية في تنفيذ العمليات
+تقليل التكاليف والعمولات
+شفافية وأمان في المعاملات
+        </p>
+
+        <p>
+            يتم شراء Lay-Coin حصريًا عبر وكلاء معتمدين داخل المغرب، مع توفير دعم مباشر للمستخدمين وتسهيل عمليات التحويل والاقتناء.
+تقنية Lay-Coin مبنية على بنية لامركزية مبتكرة، تسمح بتبادل القيمة بشكل مباشر بين المستخدمين، دون الحاجة إلى بنوك أو جهات ثالثة، مما يجعلها حلًا رقميًا عمليًا ومواكبًا لتطورات الاقتصاد الرقمي.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>الوكلاء المعتمدون</h2>
+
+        <div class="agent">
+            <div>
+                <strong>الوكيل 1</strong><br>
+              الاسم:ف simo ali<br>
+                الهاتف: 0714987969
+            </div>
+            <button onclick="contact('0714987969')">تواصل</button>
+        </div>
+
+        <div class="agent">
+            <div>
+                <strong>الوكيل 2</strong><br>
+                الاسم: rida bidarي<br>
+                الهاتف: 0715882982
+            </div>
+            <button onclick="contact('0715882982')">تواصل</button>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Lay-coin
+</footer>
+
+<script>
+function contact(number){
+    window.open("https://wa.me/212" + number.substring(1), "_blank");
+}
+</script>
+
+</body>
+</html>
